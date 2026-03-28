@@ -1,0 +1,17 @@
+# Data Manipulation & Mathematical Operations
+pandas
+numpy
+
+# Machine Learning & Modeling
+scikit-learn
+xgboost
+
+# Hyperparameter Tuning
+scikit-optimize
+
+# Data Visualization
+matplotlib
+seaborn
+
+# Model Reproduction (Saving/Loading)
+joblib
